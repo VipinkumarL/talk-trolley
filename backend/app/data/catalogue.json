@@ -1,0 +1,1166 @@
+[
+  {
+    "id": "milk-small",
+    "canonical_name": "milk",
+    "display_name": "Milk",
+    "category": "dairy",
+    "brand": "Nandini",
+    "pack_qty": 500,
+    "pack_unit": "ml",
+    "zepto_price": 32,
+    "instamart_price": 33,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "milk",
+      "doodh",
+      "dudh",
+      "haalu",
+      "ಹಾಲು",
+      "दूध"
+    ]
+  },
+  {
+    "id": "milk-large",
+    "canonical_name": "milk",
+    "display_name": "Milk",
+    "category": "dairy",
+    "brand": "Nandini",
+    "pack_qty": 1000,
+    "pack_unit": "ml",
+    "zepto_price": 60,
+    "instamart_price": 62,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "milk",
+      "doodh",
+      "dudh",
+      "haalu",
+      "ಹಾಲು",
+      "दूध"
+    ]
+  },
+  {
+    "id": "curd-small",
+    "canonical_name": "curd",
+    "display_name": "Curd",
+    "category": "dairy",
+    "brand": "Nandini",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 35,
+    "instamart_price": 34,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "curd",
+      "yogurt",
+      "dahi",
+      "mosaru",
+      "ಮೊಸರು",
+      "दही"
+    ]
+  },
+  {
+    "id": "curd-large",
+    "canonical_name": "curd",
+    "display_name": "Curd",
+    "category": "dairy",
+    "brand": "Nandini",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 66,
+    "instamart_price": 64,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "curd",
+      "yogurt",
+      "dahi",
+      "mosaru",
+      "ಮೊಸರು",
+      "दही"
+    ]
+  },
+  {
+    "id": "paneer-small",
+    "canonical_name": "paneer",
+    "display_name": "Paneer",
+    "category": "dairy",
+    "brand": "Amul",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 85,
+    "instamart_price": 88,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "paneer",
+      "ಪನೀರ್",
+      "पनीर"
+    ]
+  },
+  {
+    "id": "paneer-large",
+    "canonical_name": "paneer",
+    "display_name": "Paneer",
+    "category": "dairy",
+    "brand": "Amul",
+    "pack_qty": 400,
+    "pack_unit": "g",
+    "zepto_price": 160,
+    "instamart_price": 166,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "paneer",
+      "ಪನೀರ್",
+      "पनीर"
+    ]
+  },
+  {
+    "id": "butter-small",
+    "canonical_name": "butter",
+    "display_name": "Butter",
+    "category": "dairy",
+    "brand": "Amul",
+    "pack_qty": 100,
+    "pack_unit": "g",
+    "zepto_price": 58,
+    "instamart_price": 56,
+    "zepto_in_stock": true,
+    "instamart_in_stock": false,
+    "aliases": [
+      "butter",
+      "ಬೆಣ್ಣೆ",
+      "मक्खन"
+    ]
+  },
+  {
+    "id": "butter-large",
+    "canonical_name": "butter",
+    "display_name": "Butter",
+    "category": "dairy",
+    "brand": "Amul",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 109,
+    "instamart_price": 106,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "butter",
+      "ಬೆಣ್ಣೆ",
+      "मक्खन"
+    ]
+  },
+  {
+    "id": "cheese-small",
+    "canonical_name": "cheese",
+    "display_name": "Cheese",
+    "category": "dairy",
+    "brand": "Amul",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 125,
+    "instamart_price": 130,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "cheese",
+      "ಚೀಸ್",
+      "चीज"
+    ]
+  },
+  {
+    "id": "cheese-large",
+    "canonical_name": "cheese",
+    "display_name": "Cheese",
+    "category": "dairy",
+    "brand": "Amul",
+    "pack_qty": 400,
+    "pack_unit": "g",
+    "zepto_price": 235,
+    "instamart_price": 244,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "cheese",
+      "ಚೀಸ್",
+      "चीज"
+    ]
+  },
+  {
+    "id": "bread-small",
+    "canonical_name": "bread",
+    "display_name": "Bread",
+    "category": "bakery",
+    "brand": "Modern",
+    "pack_qty": 400,
+    "pack_unit": "g",
+    "zepto_price": 40,
+    "instamart_price": 39,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "bread",
+      "ಪಾವ್",
+      "ब्रेड"
+    ]
+  },
+  {
+    "id": "bread-large",
+    "canonical_name": "bread",
+    "display_name": "Bread",
+    "category": "bakery",
+    "brand": "Modern",
+    "pack_qty": 800,
+    "pack_unit": "g",
+    "zepto_price": 75,
+    "instamart_price": 73,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "bread",
+      "ಪಾವ್",
+      "ब्रेड"
+    ]
+  },
+  {
+    "id": "eggs-small",
+    "canonical_name": "eggs",
+    "display_name": "Eggs",
+    "category": "dairy",
+    "brand": "Farm Fresh",
+    "pack_qty": 6,
+    "pack_unit": "pcs",
+    "zepto_price": 42,
+    "instamart_price": 44,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "egg",
+      "eggs",
+      "motte",
+      "ಮೊಟ್ಟೆ",
+      "अंडा",
+      "अंडे"
+    ]
+  },
+  {
+    "id": "eggs-large",
+    "canonical_name": "eggs",
+    "display_name": "Eggs",
+    "category": "dairy",
+    "brand": "Farm Fresh",
+    "pack_qty": 12,
+    "pack_unit": "pcs",
+    "zepto_price": 79,
+    "instamart_price": 82,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "egg",
+      "eggs",
+      "motte",
+      "ಮೊಟ್ಟೆ",
+      "अंडा",
+      "अंडे"
+    ]
+  },
+  {
+    "id": "rice-small",
+    "canonical_name": "rice",
+    "display_name": "Rice",
+    "category": "staples",
+    "brand": "India Gate",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 72,
+    "instamart_price": 70,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "rice",
+      "chawal",
+      "akki",
+      "ಅಕ್ಕಿ",
+      "चावल"
+    ]
+  },
+  {
+    "id": "rice-large",
+    "canonical_name": "rice",
+    "display_name": "Rice",
+    "category": "staples",
+    "brand": "India Gate",
+    "pack_qty": 2000,
+    "pack_unit": "g",
+    "zepto_price": 135,
+    "instamart_price": 131,
+    "zepto_in_stock": false,
+    "instamart_in_stock": true,
+    "aliases": [
+      "rice",
+      "chawal",
+      "akki",
+      "ಅಕ್ಕಿ",
+      "चावल"
+    ]
+  },
+  {
+    "id": "atta-small",
+    "canonical_name": "atta",
+    "display_name": "Wheat Flour",
+    "category": "staples",
+    "brand": "Aashirvaad",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 58,
+    "instamart_price": 60,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "atta",
+      "flour",
+      "wheat flour",
+      "गेहूं आटा",
+      "ಗೋಧಿ ಹಿಟ್ಟು"
+    ]
+  },
+  {
+    "id": "atta-large",
+    "canonical_name": "atta",
+    "display_name": "Wheat Flour",
+    "category": "staples",
+    "brand": "Aashirvaad",
+    "pack_qty": 2000,
+    "pack_unit": "g",
+    "zepto_price": 109,
+    "instamart_price": 113,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "atta",
+      "flour",
+      "wheat flour",
+      "गेहूं आटा",
+      "ಗೋಧಿ ಹಿಟ್ಟು"
+    ]
+  },
+  {
+    "id": "sugar-small",
+    "canonical_name": "sugar",
+    "display_name": "Sugar",
+    "category": "staples",
+    "brand": "Madhur",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 48,
+    "instamart_price": 47,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "sugar",
+      "cheeni",
+      "sakkare",
+      "ಸಕ್ಕರೆ",
+      "चीनी"
+    ]
+  },
+  {
+    "id": "sugar-large",
+    "canonical_name": "sugar",
+    "display_name": "Sugar",
+    "category": "staples",
+    "brand": "Madhur",
+    "pack_qty": 2000,
+    "pack_unit": "g",
+    "zepto_price": 90,
+    "instamart_price": 87,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "sugar",
+      "cheeni",
+      "sakkare",
+      "ಸಕ್ಕರೆ",
+      "चीनी"
+    ]
+  },
+  {
+    "id": "salt-small",
+    "canonical_name": "salt",
+    "display_name": "Salt",
+    "category": "staples",
+    "brand": "Tata",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 24,
+    "instamart_price": 25,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "salt",
+      "namak",
+      "uppu",
+      "ಉಪ್ಪು",
+      "नमक"
+    ]
+  },
+  {
+    "id": "salt-large",
+    "canonical_name": "salt",
+    "display_name": "Salt",
+    "category": "staples",
+    "brand": "Tata",
+    "pack_qty": 2000,
+    "pack_unit": "g",
+    "zepto_price": 45,
+    "instamart_price": 47,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "salt",
+      "namak",
+      "uppu",
+      "ಉಪ್ಪು",
+      "नमक"
+    ]
+  },
+  {
+    "id": "oil-small",
+    "canonical_name": "oil",
+    "display_name": "Cooking Oil",
+    "category": "staples",
+    "brand": "Fortune",
+    "pack_qty": 1000,
+    "pack_unit": "ml",
+    "zepto_price": 145,
+    "instamart_price": 141,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "oil",
+      "cooking oil",
+      "tel",
+      "enne",
+      "ಎಣ್ಣೆ",
+      "तेल"
+    ]
+  },
+  {
+    "id": "oil-large",
+    "canonical_name": "oil",
+    "display_name": "Cooking Oil",
+    "category": "staples",
+    "brand": "Fortune",
+    "pack_qty": 2000,
+    "pack_unit": "ml",
+    "zepto_price": 273,
+    "instamart_price": 265,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "oil",
+      "cooking oil",
+      "tel",
+      "enne",
+      "ಎಣ್ಣೆ",
+      "तेल"
+    ]
+  },
+  {
+    "id": "tea-small",
+    "canonical_name": "tea",
+    "display_name": "Tea",
+    "category": "beverages",
+    "brand": "Tata Tea",
+    "pack_qty": 250,
+    "pack_unit": "g",
+    "zepto_price": 115,
+    "instamart_price": 120,
+    "zepto_in_stock": true,
+    "instamart_in_stock": false,
+    "aliases": [
+      "tea",
+      "chai",
+      "ಚಹಾ",
+      "चाय"
+    ]
+  },
+  {
+    "id": "tea-large",
+    "canonical_name": "tea",
+    "display_name": "Tea",
+    "category": "beverages",
+    "brand": "Tata Tea",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 216,
+    "instamart_price": 225,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "tea",
+      "chai",
+      "ಚಹಾ",
+      "चाय"
+    ]
+  },
+  {
+    "id": "coffee-small",
+    "canonical_name": "coffee",
+    "display_name": "Coffee",
+    "category": "beverages",
+    "brand": "Bru",
+    "pack_qty": 100,
+    "pack_unit": "g",
+    "zepto_price": 115,
+    "instamart_price": 112,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "coffee",
+      "ಕಾಫಿ",
+      "कॉफी"
+    ]
+  },
+  {
+    "id": "coffee-large",
+    "canonical_name": "coffee",
+    "display_name": "Coffee",
+    "category": "beverages",
+    "brand": "Bru",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 216,
+    "instamart_price": 210,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "coffee",
+      "ಕಾಫಿ",
+      "कॉफी"
+    ]
+  },
+  {
+    "id": "tomato-small",
+    "canonical_name": "tomato",
+    "display_name": "Tomato",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 24,
+    "instamart_price": 25,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "tomato",
+      "tomatoes",
+      "tamatar",
+      "ಟೊಮೇಟೊ",
+      "ಟೊಮ್ಯಾಟೊ",
+      "टमाटर"
+    ]
+  },
+  {
+    "id": "tomato-large",
+    "canonical_name": "tomato",
+    "display_name": "Tomato",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 45,
+    "instamart_price": 47,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "tomato",
+      "tomatoes",
+      "tamatar",
+      "ಟೊಮೇಟೊ",
+      "ಟೊಮ್ಯಾಟೊ",
+      "टमाटर"
+    ]
+  },
+  {
+    "id": "onion-small",
+    "canonical_name": "onion",
+    "display_name": "Onion",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 25,
+    "instamart_price": 24,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "onion",
+      "onions",
+      "pyaz",
+      "eerulli",
+      "ನೀರುಳ್ಳಿ",
+      "ಈರುಳ್ಳಿ",
+      "प्याज"
+    ]
+  },
+  {
+    "id": "onion-large",
+    "canonical_name": "onion",
+    "display_name": "Onion",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 47,
+    "instamart_price": 46,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "onion",
+      "onions",
+      "pyaz",
+      "eerulli",
+      "ನೀರುಳ್ಳಿ",
+      "ಈರುಳ್ಳಿ",
+      "प्याज"
+    ]
+  },
+  {
+    "id": "potato-small",
+    "canonical_name": "potato",
+    "display_name": "Potato",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 22,
+    "instamart_price": 23,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "potato",
+      "potatoes",
+      "aloo",
+      "ಆಲೂಗಡ್ಡೆ",
+      "आलू"
+    ]
+  },
+  {
+    "id": "potato-large",
+    "canonical_name": "potato",
+    "display_name": "Potato",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 41,
+    "instamart_price": 43,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "potato",
+      "potatoes",
+      "aloo",
+      "ಆಲೂಗಡ್ಡೆ",
+      "आलू"
+    ]
+  },
+  {
+    "id": "carrot-small",
+    "canonical_name": "carrot",
+    "display_name": "Carrot",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 30,
+    "instamart_price": 29,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "carrot",
+      "carrots",
+      "ಗಜ್ಜರಿ",
+      "गाजर"
+    ]
+  },
+  {
+    "id": "carrot-large",
+    "canonical_name": "carrot",
+    "display_name": "Carrot",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 56,
+    "instamart_price": 54,
+    "zepto_in_stock": false,
+    "instamart_in_stock": true,
+    "aliases": [
+      "carrot",
+      "carrots",
+      "ಗಜ್ಜರಿ",
+      "गाजर"
+    ]
+  },
+  {
+    "id": "cucumber-small",
+    "canonical_name": "cucumber",
+    "display_name": "Cucumber",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 28,
+    "instamart_price": 29,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "cucumber",
+      "खीरा",
+      "ಸೌತೆಕಾಯಿ"
+    ]
+  },
+  {
+    "id": "cucumber-large",
+    "canonical_name": "cucumber",
+    "display_name": "Cucumber",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 53,
+    "instamart_price": 55,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "cucumber",
+      "खीरा",
+      "ಸೌತೆಕಾಯಿ"
+    ]
+  },
+  {
+    "id": "capsicum-small",
+    "canonical_name": "capsicum",
+    "display_name": "Capsicum",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 38,
+    "instamart_price": 37,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "capsicum",
+      "bell pepper",
+      "ಸೀಮೆ ಮೆಣಸಿನಕಾಯಿ",
+      "शिमला मिर्च"
+    ]
+  },
+  {
+    "id": "capsicum-large",
+    "canonical_name": "capsicum",
+    "display_name": "Capsicum",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 71,
+    "instamart_price": 69,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "capsicum",
+      "bell pepper",
+      "ಸೀಮೆ ಮೆಣಸಿನಕಾಯಿ",
+      "शिमला मिर्च"
+    ]
+  },
+  {
+    "id": "banana-small",
+    "canonical_name": "banana",
+    "display_name": "Banana",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 32,
+    "instamart_price": 33,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "banana",
+      "bananas",
+      "ಬಾಳೆಹಣ್ಣು",
+      "केला"
+    ]
+  },
+  {
+    "id": "banana-large",
+    "canonical_name": "banana",
+    "display_name": "Banana",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 60,
+    "instamart_price": 62,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "banana",
+      "bananas",
+      "ಬಾಳೆಹಣ್ಣು",
+      "केला"
+    ]
+  },
+  {
+    "id": "apple-small",
+    "canonical_name": "apple",
+    "display_name": "Apple",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 90,
+    "instamart_price": 87,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "apple",
+      "apples",
+      "ಸೇಬು",
+      "सेब"
+    ]
+  },
+  {
+    "id": "apple-large",
+    "canonical_name": "apple",
+    "display_name": "Apple",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 169,
+    "instamart_price": 164,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "apple",
+      "apples",
+      "ಸೇಬು",
+      "सेब"
+    ]
+  },
+  {
+    "id": "orange-small",
+    "canonical_name": "orange",
+    "display_name": "Orange",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 45,
+    "instamart_price": 47,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "orange",
+      "oranges",
+      "ಕಿತ್ತಳೆ",
+      "संतरा"
+    ]
+  },
+  {
+    "id": "orange-large",
+    "canonical_name": "orange",
+    "display_name": "Orange",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 85,
+    "instamart_price": 88,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "orange",
+      "oranges",
+      "ಕಿತ್ತಳೆ",
+      "संतरा"
+    ]
+  },
+  {
+    "id": "grapes-small",
+    "canonical_name": "grapes",
+    "display_name": "Grapes",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 55,
+    "instamart_price": 53,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "grapes",
+      "ದ್ರಾಕ್ಷಿ",
+      "अंगूर"
+    ]
+  },
+  {
+    "id": "grapes-large",
+    "canonical_name": "grapes",
+    "display_name": "Grapes",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 103,
+    "instamart_price": 100,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "grapes",
+      "ದ್ರಾಕ್ಷಿ",
+      "अंगूर"
+    ]
+  },
+  {
+    "id": "lemon-small",
+    "canonical_name": "lemon",
+    "display_name": "Lemon",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 250,
+    "pack_unit": "g",
+    "zepto_price": 25,
+    "instamart_price": 26,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "lemon",
+      "lemons",
+      "nimbe",
+      "ನಿಂಬೆ",
+      "नींबू"
+    ]
+  },
+  {
+    "id": "lemon-large",
+    "canonical_name": "lemon",
+    "display_name": "Lemon",
+    "category": "fruits",
+    "brand": "Fresh",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 47,
+    "instamart_price": 49,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "lemon",
+      "lemons",
+      "nimbe",
+      "ನಿಂಬೆ",
+      "नींबू"
+    ]
+  },
+  {
+    "id": "chilli-small",
+    "canonical_name": "chilli",
+    "display_name": "Green Chilli",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 100,
+    "pack_unit": "g",
+    "zepto_price": 18,
+    "instamart_price": 17,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "green chilli",
+      "chilli",
+      "chillies",
+      "ಮೆಣಸಿನಕಾಯಿ",
+      "हरी मिर्च"
+    ]
+  },
+  {
+    "id": "chilli-large",
+    "canonical_name": "chilli",
+    "display_name": "Green Chilli",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 34,
+    "instamart_price": 33,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "green chilli",
+      "chilli",
+      "chillies",
+      "ಮೆಣಸಿನಕಾಯಿ",
+      "हरी मिर्च"
+    ]
+  },
+  {
+    "id": "ginger-small",
+    "canonical_name": "ginger",
+    "display_name": "Ginger",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 28,
+    "instamart_price": 29,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "ginger",
+      "ಅಲ್ಲಂ",
+      "ಶುಂಠಿ",
+      "अदरक"
+    ]
+  },
+  {
+    "id": "ginger-large",
+    "canonical_name": "ginger",
+    "display_name": "Ginger",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 400,
+    "pack_unit": "g",
+    "zepto_price": 53,
+    "instamart_price": 55,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "ginger",
+      "ಅಲ್ಲಂ",
+      "ಶುಂಠಿ",
+      "अदरक"
+    ]
+  },
+  {
+    "id": "garlic-small",
+    "canonical_name": "garlic",
+    "display_name": "Garlic",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 200,
+    "pack_unit": "g",
+    "zepto_price": 35,
+    "instamart_price": 34,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "garlic",
+      "ಬೆಳ್ಳುಳ್ಳಿ",
+      "लहसुन"
+    ]
+  },
+  {
+    "id": "garlic-large",
+    "canonical_name": "garlic",
+    "display_name": "Garlic",
+    "category": "vegetables",
+    "brand": "Fresh",
+    "pack_qty": 400,
+    "pack_unit": "g",
+    "zepto_price": 66,
+    "instamart_price": 64,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "garlic",
+      "ಬೆಳ್ಳುಳ್ಳಿ",
+      "लहसुन"
+    ]
+  },
+  {
+    "id": "dal-small",
+    "canonical_name": "dal",
+    "display_name": "Toor Dal",
+    "category": "staples",
+    "brand": "Tata Sampann",
+    "pack_qty": 500,
+    "pack_unit": "g",
+    "zepto_price": 88,
+    "instamart_price": 92,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "dal",
+      "toor dal",
+      "arhar dal",
+      "ಬೇಳೆ",
+      "दाल"
+    ]
+  },
+  {
+    "id": "dal-large",
+    "canonical_name": "dal",
+    "display_name": "Toor Dal",
+    "category": "staples",
+    "brand": "Tata Sampann",
+    "pack_qty": 1000,
+    "pack_unit": "g",
+    "zepto_price": 165,
+    "instamart_price": 172,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "dal",
+      "toor dal",
+      "arhar dal",
+      "ಬೇಳೆ",
+      "दाल"
+    ]
+  },
+  {
+    "id": "oats-small",
+    "canonical_name": "oats",
+    "display_name": "Oats",
+    "category": "breakfast",
+    "brand": "Quaker",
+    "pack_qty": 400,
+    "pack_unit": "g",
+    "zepto_price": 95,
+    "instamart_price": 92,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "oats",
+      "ಓಟ್ಸ್",
+      "ओट्स"
+    ]
+  },
+  {
+    "id": "oats-large",
+    "canonical_name": "oats",
+    "display_name": "Oats",
+    "category": "breakfast",
+    "brand": "Quaker",
+    "pack_qty": 800,
+    "pack_unit": "g",
+    "zepto_price": 179,
+    "instamart_price": 174,
+    "zepto_in_stock": true,
+    "instamart_in_stock": true,
+    "aliases": [
+      "oats",
+      "ಓಟ್ಸ್",
+      "ओट्स"
+    ]
+  }
+]

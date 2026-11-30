@@ -1,0 +1,30 @@
+name: talktrolley
+
+services:
+  backend:
+    build: ./backend
+    container_name: talktrolley-backend
+    environment:
+      TALKTROLLEY_DB_PATH: ${TALKTROLLEY_DB_PATH:-/srv/data/talktrolley.db}
+    ports:
+      - "8000:8000"
+    volumes:
+      - talktrolley_data:/srv/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+      start_period: 5s
+
+  frontend:
+    build: ./frontend
+    container_name: talktrolley-frontend
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "3000:80"
+
+volumes:
+  talktrolley_data:
